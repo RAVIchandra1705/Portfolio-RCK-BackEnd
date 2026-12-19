@@ -53,6 +53,7 @@ public class SecurityConfig {
 						.requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
 						//public endpoints (no login required)
 						.requestMatchers("/api/auth/**").permitAll()
+						.requestMatchers(HttpMethod.GET, "/api/health").permitAll()
 						.requestMatchers(HttpMethod.GET, "/api/assets/**").permitAll()
 						.requestMatchers(HttpMethod.HEAD, "/api/assets/**").permitAll()
 						.requestMatchers(HttpMethod.POST,"/api/contact").permitAll()
