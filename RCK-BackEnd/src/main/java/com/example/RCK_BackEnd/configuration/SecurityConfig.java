@@ -54,6 +54,7 @@ public class SecurityConfig {
 						//public endpoints (no login required)
 						.requestMatchers("/api/auth/**").permitAll()
 						.requestMatchers(HttpMethod.GET, "/api/assets/**").permitAll()
+						.requestMatchers(HttpMethod.HEAD, "/api/assets/**").permitAll()
 						.requestMatchers(HttpMethod.POST,"/api/contact").permitAll()
 						//Protected admin endpoints (JWT token Required)
 						.anyRequest().authenticated()
